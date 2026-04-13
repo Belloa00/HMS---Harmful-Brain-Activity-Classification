@@ -1,0 +1,8 @@
+keras-cv
+tensorflow
+keras
+pandas
+matplotlib
+joblib
+opencv-python
+scikit-learn
